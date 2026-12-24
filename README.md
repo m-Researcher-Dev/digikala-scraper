@@ -1,95 +1,91 @@
+<div align="center">
 
-# 🖥️ Digikala Laptop Scraper / استخراج لپ‌تاپ از دیجی‌کالا
+# 🖥️ Digikala Laptop Scraper — Selenium Edition
 
-![Application Preview](screenshot.png)
+**A Streamlit interface for collecting laptop listings from Digikala with Selenium-based browser automation.**
 
----
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org/)
+[![Selenium](https://img.shields.io/badge/Selenium-Browser%20Automation-43B02A?style=for-the-badge&logo=selenium&logoColor=white)](https://www.selenium.dev/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 
-# 🌍 English Documentation
-
-## ✨ Features
-
-- **Smart Browser Management**  
-  Automatic Edge browser updates and dynamic WebDriver installation
-
-- **Anti-Detection System**  
-  Headless mode support and randomized user fingerprint simulation
-
-- **Data Processing**  
-  Scrape 1–40 pages of product listings and export to Excel with one-click download
+</div>
 
 ---
 
-## 🚀 Quick Start
+## 🇬🇧 Overview
 
-### Install dependencies
+This project extracts laptop listings from Digikala using Selenium and presents the workflow through a Streamlit application. It is the earlier Selenium-based implementation; a separate repository contains the Playwright edition.
+
+### Features
+
+- Streamlit-based interface
+- Selenium browser automation
+- Edge/WebDriver setup helpers
+- Configurable listing-page range
+- Product data export to Excel
+- Browser and process cleanup helpers
+
+### Preview
+
+<div align="center">
+<img src="screenshot.png" alt="Digikala Selenium scraper application preview" width="92%">
+</div>
+
+### Quick start
+
 ```bash
+git clone https://github.com/m-Researcher-Dev/digikala-scraper.git
+cd digikala-scraper
+python -m venv .venv
+# Activate the virtual environment, then:
 pip install selenium streamlit openpyxl pandas psutil requests
-```
-
-Run application
-
-```bash
 streamlit run project_1.py
 ```
 
----
+### Main files
 
-🧠 Core Components
+| File | Purpose |
+|---|---|
+| `project_1.py` | Streamlit application and scraping workflow |
+| `selenium_setting.py` | Selenium and browser setup helpers |
+| `kill_browser.py` | Browser process cleanup |
+| `screenshot.png` | Application preview |
 
-· project_1.py – Main application logic
-· selenium_setting.py – Browser automation setup
-· kill_browser.py – Process and browser management
+### Related implementation
 
----
+[Digikala Laptop Scraper — Playwright Edition](https://github.com/m-Researcher-Dev/digikala-playwright-scraper) is a separate implementation using Playwright and a modular callback-based scraping layer.
 
-📚 فارسی / Persian Documentation
+### Limitations
 
-✨ ویژگی‌ها
-
-· مدیریت هوشمند مرورگر
-    بروزرسانی خودکار Microsoft Edge و نصب خودکار WebDriver
-
-· سیستم ضد شناسایی
-    پشتیبانی از حالت Headless و شبیه‌سازی اثرانگشت تصادفی کاربر
-
-· پردازش داده
-    استخراج ۱ تا ۴۰ صفحه از نتایج و خروجی اکسل با قابلیت دانلود مستقیم
+- Selectors and browser setup depend on the current Digikala page structure.
+- WebDriver and browser compatibility can change over time.
+- Use responsibly and respect the target website's terms and rate limits.
 
 ---
 
-🚀 راه‌اندازی سریع
+## 🇮🇷 معرفی فارسی
 
-نصب پیش‌نیازها
+این نسخه قدیمی‌تر اسکرپر لپ‌تاپ دیجی‌کالا است که با **Selenium** و رابط **Streamlit** توسعه داده شده است. برنامه فهرست لپ‌تاپ‌ها را جمع‌آوری کرده و امکان خروجی گرفتن از داده‌ها را فراهم می‌کند.
+
+### قابلیت‌ها
+
+- رابط کاربری Streamlit
+- خودکارسازی مرورگر با Selenium
+- ابزارهای راه‌اندازی Edge و WebDriver
+- تعیین بازه صفحات برای جمع‌آوری
+- خروجی Excel
+- مدیریت و پاک‌سازی پردازش مرورگر
+
+### نصب و اجرا
 
 ```bash
+git clone https://github.com/m-Researcher-Dev/digikala-scraper.git
+cd digikala-scraper
+python -m venv .venv
 pip install selenium streamlit openpyxl pandas psutil requests
-```
-
-اجرای برنامه
-
-```bash
 streamlit run project_1.py
 ```
 
----
+نسخه جدیدتر و مستقل مبتنی بر Playwright در مخزن [digikala-playwright-scraper](https://github.com/m-Researcher-Dev/digikala-playwright-scraper) قرار دارد.
 
-🧠 اجزای اصلی
-
-· project_1.py – منطق اصلی برنامه
-· selenium_setting.py – تنظیمات اتوماسیون مرورگر
-· kill_browser.py – مدیریت پردازش‌ها و مرورگر
-
----
-
-📁 File Structure
-
-```
-📦 project
-├── 📜 project_1.py
-├── 📜 selenium_setting.py
-├── 📜 kill_browser.py
-├── 📂 webdrivers
-├── 📷 screenshot.png
-└── 📜 README.md
-```
+</div>
