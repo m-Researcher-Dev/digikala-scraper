@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="assets/digikala-selenium-banner.svg" alt="digikala-scraper project banner" width="100%">
+
+</div>
+
+<div align="center">
+
 # 🖥️ Digikala Laptop Scraper — Selenium Edition
 
 **A Streamlit interface for collecting laptop listings from Digikala with Selenium-based browser automation.**
