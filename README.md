@@ -95,3 +95,10 @@ streamlit run project_1.py
 نسخه جدیدتر و مستقل مبتنی بر Playwright در مخزن [digikala-playwright-scraper](https://github.com/m-Researcher-Dev/digikala-playwright-scraper) قرار دارد.
 
 </div>
+
+
+---
+
+## License
+
+No open-source license is currently provided in this repository. Please contact the author before reusing, modifying, or redistributing the project.
